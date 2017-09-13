@@ -1,10 +1,11 @@
 ## 软件列表
 
 - Git，代码版本管理
-- Java，最低1.7版本，Gerrit安装包是个war包
+- Java，最低1.7版本
+- Gerrit，安装包是个war包
 - 数据库，Gerrit支持H2（内置） / MySQL / PostgreSQL，本安装选择PostgreSQL，完全开源且适合大规模数据的部署
 - 身份认证，审核的前提是做身份认证来登陆Web，Gerrit支持OpenID / HTTP / LDAP，本安装选择已经搭建好的LDAP，但会讲解HTTP方式的认证，需要Apache做反向代理。
-- 操作系统是ubuntu 14.04
+- 操作系统，ubuntu 14.04
 
 ## **Git安装**
 
